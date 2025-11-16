@@ -1,0 +1,51 @@
+﻿[EduLocker] Using consistent database at: C:\Users\Haziq zahidi\AppData\Roaming\EduLocker\users.db
+[DEBUG] Data Path: C:\Users\Haziq zahidi\AppData\Roaming\EduLocker\test.txt
+[EduLocker] Using consistent database at: C:\Users\Haziq zahidi\AppData\Roaming\EduLocker\users.db
+[EduLocker] Using consistent database at: C:\Users\Haziq zahidi\AppData\Roaming\EduLocker\users.db
+[+] Database backup created -> C:\Users\Haziq zahidi\AppData\Roaming\EduLocker\edulocker_backup.db
+Registration result: True
+Authentication result: True
+[EduLocker] Using consistent database at: C:\Users\Haziq zahidi\AppData\Roaming\EduLocker\users.db
+[+] Database backup created -> C:\Users\Haziq zahidi\AppData\Roaming\EduLocker\edulocker_backup.db
+test_userB registration: True
+All users: ['Haziq', 'DEMO', 'test_userA', 'test_userB']
+[EduLocker] Using consistent database at: C:\Users\Haziq zahidi\AppData\Roaming\EduLocker\users.db
+[+] Database backup created -> C:\Users\Haziq zahidi\AppData\Roaming\EduLocker\edulocker_backup.db
+Lock result: C:\Users\Haziq zahidi\Desktop\SecuredByEduLocker\test_userA\TestFolder_Core_20251029_025720.zip.locked
+[EduLocker] Using consistent database at: C:\Users\Haziq zahidi\AppData\Roaming\EduLocker\users.db
+[+] Database backup created -> C:\Users\Haziq zahidi\AppData\Roaming\EduLocker\edulocker_backup.db
+Lock result: C:\Users\Haziq zahidi\Desktop\SecuredByEduLocker\test_userA\TestFolder_Core_20251029_025735.zip.locked
+[EduLocker] Using consistent database at: C:\Users\Haziq zahidi\AppData\Roaming\EduLocker\users.db
+[+] Database backup created -> C:\Users\Haziq zahidi\AppData\Roaming\EduLocker\edulocker_backup.db
+Lock result: C:\Users\Haziq zahidi\Desktop\SecuredByEduLocker\test_userA\TestFolder_Core_20251029_025758.zip.locked
+[EduLocker] Using consistent database at: C:\Users\Haziq zahidi\AppData\Roaming\EduLocker\users.db
+Current dir: C:\Users\Haziq zahidi\Desktop\EduLocker Secure Access FiIe
+TestFolder_Core exists: True
+Is directory: True
+[+] Database backup created -> C:\Users\Haziq zahidi\AppData\Roaming\EduLocker\edulocker_backup.db
+Lock result: C:\Users\Haziq zahidi\Desktop\SecuredByEduLocker\test_userA\TestFolder_Core_20251029_025834.zip.locked
+[EduLocker] Using consistent database at: C:\Users\Haziq zahidi\AppData\Roaming\EduLocker\users.db
+[EduLocker] Unlocked using master key
+Unlock result: C:\Users\Haziq zahidi\Desktop\SecuredByEduLocker\test_userA\EduLockerTest_Core
+[EduLocker] Using consistent database at: C:\Users\Haziq zahidi\AppData\Roaming\EduLocker\users.db
+[+] Database backup created -> C:\Users\Haziq zahidi\AppData\Roaming\EduLocker\edulocker_backup.db
+Password reset result: None
+[EduLocker] Using consistent database at: C:\Users\Haziq zahidi\AppData\Roaming\EduLocker\users.db
+Old password auth: False
+New password auth: True
+[EduLocker] Using consistent database at: C:\Users\Haziq zahidi\AppData\Roaming\EduLocker\users.db
+All users from admin panel:
+  - Haziq
+  - DEMO
+  - test_userA
+  - test_userB
+[EduLocker] Using consistent database at: C:\Users\Haziq zahidi\AppData\Roaming\EduLocker\users.db
+Database stats: {'users': 4, 'locked_files': 12, 'event_logs': 'Table does not exist', 'failed_attempts': 1, 'reset_tokens': 0, 'disabled_users': 0}
+[EduLocker] Using consistent database at: C:\Users\Haziq zahidi\AppData\Roaming\EduLocker\users.db
+[+] Database backup created -> C:\Users\Haziq zahidi\AppData\Roaming\EduLocker\edulocker_backup.db
+[+] Database backup created -> C:\Users\Haziq zahidi\AppData\Roaming\EduLocker\edulocker_backup.db
+test_userA deletion: None
+test_userB deletion: None
+[EduLocker] Using consistent database at: C:\Users\Haziq zahidi\AppData\Roaming\EduLocker\users.db
+Remaining test users: []
+Cleanup successful: True
